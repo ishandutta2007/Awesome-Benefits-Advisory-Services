@@ -1,28 +1,19 @@
-# Awesome-Benefits-Advisory-Services
+# 🚀 Awesome-Benefits-Advisory-Services
 
-## Top Benefits Advisory Services & Employee Benefits Tech Ecosystem
-
-
+## 🏆 Top Benefits Advisory Services, PEOs, HRIS Brokerages & Employee Benefits Tech Ecosystem
 
 <div align="center">
 
+![Awesome Benefits Advisory Services Banner](assets/banner.svg)
 
+<br/>
 
-<a href="https://github.com"><img src="https://shields.io" alt="Awesome"/></a><a href="https://discord.gg"><img src="https://shields.io" alt="Discord" /></a>
-
-[![Awesome](https://awesome.re)](https://github.com)
-
-[![GitHub_Stars](https://shields.io)](https://github.com)
-
-[![GitHub forks](https://shields.io)](https://github.com)
-
-[![Contributions Welcome](https://shields.io)](CONTRIBUTING.md)
-
-[![License: MIT](https://shields.io)](LICENSE)
-
-<a href="https://github.com"><img alt="GitHub followers" src="https://shields.io" /></a>
-
-
+<a href="https://github.com/ishandutta2007/Awesome-Awesome-Awesome"><img src="https://img.shields.io/badge/Awesome-%E2%9C%94-blueviolet?style=flat-square&logo=github" alt="Awesome"/></a><a href="https://discord.gg/jc4xtF58Ve"><img src="https://img.shields.io/badge/Discord-5865F2?style=for-the-badge&logo=discord&logoColor=white" alt="Discord" /></a>
+[![GitHub Stars](https://img.shields.io/github/stars/ishandutta2007/Awesome-Benefits-Advisory-Services?style=social)](https://github.com/ishandutta2007/Awesome-Benefits-Advisory-Services/stargazers)
+[![GitHub Forks](https://img.shields.io/github/forks/ishandutta2007/Awesome-Benefits-Advisory-Services?style=social)](https://github.com/ishandutta2007/Awesome-Benefits-Advisory-Services/network/members)
+[![Contributions Welcome](https://img.shields.io/badge/Contributions-Welcome-brightgreen.svg?style=flat-square)](CONTRIBUTING.md)
+[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg?style=flat-square)](LICENSE)
+<a href="https://github.com/ishandutta2007"><img alt="GitHub followers" src="https://img.shields.io/github/followers/ishandutta2007?label=Follow" /></a>
 
 </div>
 
@@ -153,3 +144,51 @@ Below is a detailed comparison of commercial Benefits Advisory Services, tech-en
 | **[Justworks](https://justworks.com)** | **~$1B+ Valuation** ($143M+ raised; $1B+ gross platform volume) | 🟠 Transparent PEO and payroll platform giving SMBs access to large-group medical, dental, vision, mental health, and 401(k) plans with 24/7 HR support. | Transparent-Pricing PEO & Payroll | **$59/employee/month** (Payroll); **$109/employee/month** (PEO tier with full access to group health plans) | **No permanent free tier**; instant online quote and guided demo available |
 
 | **[Sequoia (Sequoia One / Consulting)](https://sequoia.com)** | **~$1B+ Valuation** (Private; premier tech/VC benefits advisory) | 🌲 Premier people-driven benefits and total rewards advisory (**Sequoia Consulting** & **Sequoia One PEO**) featuring the **Sequoia People Platform** and total comp statements. | Tech-Enabled Brokerage, Total Rewards & PEO | **$0 direct broker fee** for standard carrier-commissioned plans; **Sequoia One PEO** starts around **~$120–$180/employee/month** | **0-day self-serve free trial**; free annual **Sequoia Benefits Benchmarking** insights & guided demo |
+
+---
+
+## 🛠️ Open-Source GitHub Projects
+
+### 🌟 Top Open-Source Repositories (Ranked by Stars)
+
+| Project | Stars | Category & Focus | Key Capabilities |
+|:---|:---|:---|:---|
+| **[Odoo](https://github.com/odoo/odoo)** | [![GitHub stars](https://img.shields.io/github/stars/odoo/odoo?style=social&color=white)](https://github.com/odoo/odoo/stargazers) | 🧩 Open-Source ERP & HR Suite | Modular HR, employee directory, contracts, time off, expense management, and payroll/benefits integrations. |
+| **[ERPNext](https://github.com/frappe/erpnext)** | [![GitHub stars](https://img.shields.io/github/stars/frappe/erpnext?style=social&color=white)](https://github.com/frappe/erpnext/stargazers) | 🏢 Open-Source ERP & Payroll | Full-featured ERP with built-in HR, salary structures, tax/benefit deductions, and employee self-service. |
+| **[Frappe HR](https://github.com/frappe/hrms)** | [![GitHub stars](https://img.shields.io/github/stars/frappe/hrms?style=social&color=white)](https://github.com/frappe/hrms/stargazers) | 👥 Modern Open-Source HRIS | Dedicated HR & payroll platform supporting leave, attendance, claims, and flexible employee benefit components. |
+| **[HAPI FHIR](https://github.com/hapifhir/hapi-fhir)** | [![GitHub stars](https://img.shields.io/github/stars/hapifhir/hapi-fhir?style=social&color=white)](https://github.com/hapifhir/hapi-fhir/stargazers) | 🏥 Healthcare Data & FHIR API | Java-based HL7 FHIR implementation for healthcare interoperability, carrier claims, and benefits data exchange. |
+| **[Horilla](https://github.com/horilla-opensource/horilla)** | [![GitHub stars](https://img.shields.io/github/stars/horilla-opensource/horilla?style=social&color=white)](https://github.com/horilla-opensource/horilla/stargazers) | ⚡ Open-Source HRMS | Django-based HRMS featuring onboarding, payroll, allowances, deductions, and employee asset/benefit tracking. |
+| **[OrangeHRM](https://github.com/orangehrm/orangehrm)** | [![GitHub stars](https://img.shields.io/github/stars/orangehrm/orangehrm?style=social&color=white)](https://github.com/orangehrm/orangehrm/stargazers) | 🍊 Enterprise Open-Source HRIS | Comprehensive HR management with PIM, leave, time tracking, and configurable benefits/deduction workflows. |
+| **[OpenFisca Core](https://github.com/openfisca/openfisca-core)** | [![GitHub stars](https://img.shields.io/github/stars/openfisca/openfisca-core?style=social&color=white)](https://github.com/openfisca/openfisca-core/stargazers) | 🧮 Tax & Benefits Rules Engine | Versatile microsimulation engine for modeling tax-benefit systems, subsidies, and total-compensation rules. |
+| **[IceHrm](https://github.com/gamonoid/icehrm)** | [![GitHub stars](https://img.shields.io/github/stars/gamonoid/icehrm?style=social&color=white)](https://github.com/gamonoid/icehrm/stargazers) | ❄️ Self-Hosted HRIS | Lightweight HRIS for SMBs with employee records, leave management, expense claims, and payroll prep. |
+| **[PolicyEngine Core](https://github.com/PolicyEngine/policyengine-core)** | [![GitHub stars](https://img.shields.io/github/stars/PolicyEngine/policyengine-core?style=social&color=white)](https://github.com/PolicyEngine/policyengine-core/stargazers) | 📊 Actuarial & Policy Modeling | Open-source microsimulation framework for calculating tax, welfare, and employee benefit eligibility impacts. |
+| **[OpenIMIS](https://github.com/openimis/openimis-be_py)** | [![GitHub stars](https://img.shields.io/github/stars/openimis/openimis-be_py?style=social&color=white)](https://github.com/openimis/openimis-be_py/stargazers) | 🛡️ Health Insurance & Claims | Open-source health financing and insurance management system for enrollment, policy, and claims processing. |
+
+---
+
+## 📈 Star History
+
+[![Star History Chart](https://www.star-history.com/svg?repos=ishandutta2007/Awesome-Benefits-Advisory-Services&type=date&legend=top-left)](https://www.star-history.com/#ishandutta2007/Awesome-Benefits-Advisory-Services&type=date&legend=top-left)
+
+---
+
+## 💖 Support
+
+Thank you for exploring **Awesome Benefits Advisory Services**! 🙏
+
+If you found this curated directory helpful for comparing **employee benefits brokerages**, **PEOs**, **HRIS platforms**, or **open-source HR tech**, please consider:
+- ⭐ **Starring** this repository to help others discover it
+- 🍴 **Forking** and **sharing** it with your HR, finance, or engineering team
+- ☕ **Buying me a coffee / Sponsoring** my open-source work on the [GitHub Sponsor Dashboard](https://github.com/sponsors/ishandutta2007)
+
+---
+
+## 🤝 How to Contribute
+
+Contributions are welcome! Please feel free to submit a Pull Request or open an Issue to add new **Benefits Advisory Services**, **PEOs**, **EDI 834 tools**, or **open-source HRIS projects**.
+
+---
+
+## ⚖️ Disclaimer
+
+All pricing, valuations, and market data are provided for informational purposes only and may vary by company size, state, and carrier underwriting. Please verify current terms directly with each vendor.
